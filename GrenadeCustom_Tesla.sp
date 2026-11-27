@@ -36,8 +36,8 @@ public Plugin myinfo =
 #define TESLA_SHAKE_FREQUENCY   5.0
 #define TESLA_SHAKE_DURATION    2.0
 
-#define PARTICLE_NADE           "particles/cs2craft/lightning/lightning_nade.vpcf"
-#define PARTICLE_BOLT           "particles/cs2craft/lightning/lightning.vpcf"
+#define PARTICLE_NADE           "particles/cs2/lightning/lightning_nade.vpcf"
+#define PARTICLE_BOLT           "particles/cs2/lightning/lightning.vpcf"
 
 #define DECOY_DEF_INDEX_TASER   31      // decoy «стреляет» звуками тазера
 #define MAX_GRENADES            32
